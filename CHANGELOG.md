@@ -3,6 +3,30 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 an increase to the minimum supported Rust version is not treated as a breaking change.
 See the README's "Versioning" section for what each level means for the trust material.
 
+## [1.0.0-rc.4] - 2026-12-01
+
+### Changed
+- The trust material is CCADB's as of 2026-12-01, from 2026-11-09. The roots and their trust bits
+  are unchanged.
+- The intermediate-CA store (`mozilla_cas`) carries 2472 certificates, from 2505: 26 added and 59
+  dropped.
+  - Added: eight BJCA G3 SSL CAs (DV, IV, OV and EV under each of BJCA Global Root CA1 and CA2),
+    six GlobalSign GCC R46 and E46 DV, OV and EV TLS CAs 2027 H1, GlobalSign Atlas ECCR5 EV TLS CA
+    2026, four Atos TrustedRoot Server DV and OV CAs 2026 (RSA and ECC), DigiCert's RapidSSL and
+    Thawte G3 TLS ECC P-384 SHA384 2026 CAs, the NETLOCK Trust SMIME ECC and Trust Qualified SMIME
+    ECC CAs, and new certificates for SECOM Passport for Member PUB CA4 and SHECA DV and OV Server
+    CA G5, whose earlier certificates are dropped.
+  - Dropped as expired: WoSign EV SSL CA (2026-11-10) and Alibaba Cloud GCC R3 AlphaSSL, DV TLS and
+    OV TLS CAs 2023 (2026-11-17).
+  - Dropped while still within their validity period, no longer in CCADB's reports: 21 Atos and
+    Eviden TrustedRoot client, mail-gateway and server CAs (among them Eviden TrustedRoot Client CA
+    for Bull G2 2026, revoked on 2026-11-20 for subject attributes encoded in reverse order,
+    [Bugzilla 2093502](https://bugzilla.mozilla.org/show_bug.cgi?id=2093502)); 19 D-Trust
+    and E.ON CAs; DigiCert's
+    GeoTrust, RapidSSL and Thawte TLS ECC CA G1; IdenTrust Commercial Root TLS ECC CA 2 and TLS RSA
+    CA 2; SECOM Passport for Member PUB CA5 and CA8; SHECA EV Server CA G3; AlwaysOnSSL TLS ECC CA
+    G1, Cybertrust Japan SureMail CA G4, TrustAsia TLS ECC CA G9 and ZoTrus RSA OV SSL CA G1.
+
 ## [1.0.0-rc.3] - 2026-11-12
 
 ### Changed
