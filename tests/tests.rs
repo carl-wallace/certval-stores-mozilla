@@ -25,7 +25,7 @@ const EXPECTED_EMAIL: usize = 83;
 const EXPECTED_ALL: usize = 165;
 /// Intermediates in the `mozilla_cas` store.
 #[cfg(feature = "mozilla_cas")]
-const EXPECTED_INTERMEDIATES: usize = 2505;
+const EXPECTED_INTERMEDIATES: usize = 2472;
 
 /// Digests over the *sets* the snapshot carries, which the counts above cannot see.
 ///
@@ -39,7 +39,7 @@ const EXPECTED_INTERMEDIATES: usize = 2505;
 const EXPECTED_ROOT_SET: &str = "02db87df5a95967f0d749f4b20190bca17b0130819bf8c96008b5251c508eaf6";
 #[cfg(feature = "mozilla_cas")]
 const EXPECTED_INTERMEDIATE_SET: &str =
-    "e3d61df1c9f1b6da5c5b0b6c7931d518c2b18d218b2ad753b4ef276b6c38db65";
+    "bd5bef943efe845f7a80a461e195f798829a4ae88866462eb3e0c713a35e68db";
 
 /// Fingerprint of a certificate set, independent of the order it is stored in.
 ///
