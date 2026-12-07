@@ -32,9 +32,9 @@ dependencies = [
 
 [[package]]
 name = "certval"
-version = "0.2.0-rc.4"
+version = "0.2.0-rc.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7bec397c6deb5ebc13d05b628e1690ccd01b90ee480bae4630dc73600f0865c8"
+checksum = "3811edc20a6ef9fada8b7d1de66a7852237bce6e94228a281d4f9e0361061c53"
 dependencies = [
  "base64ct",
  "cfg-if",
@@ -55,7 +55,6 @@ dependencies = [
  "readonly",
  "rsa",
  "serde",
- "sha1",
  "sha2",
  "signature",
  "spin",
@@ -67,9 +66,9 @@ dependencies = [
 
 [[package]]
 name = "certval_stores_core"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "44fecf43bb98f7aae251dae5fb5759cd9fb4fd00d2c8ee6015b1644d90f0849c"
+checksum = "dca61af611762254ed8ec1c3bc18eb833fca684aa62beef4c1403fe1eae6a7ec"
 dependencies = [
  "certval",
  "certval_stores_provider_core",
@@ -81,7 +80,7 @@ dependencies = [
 
 [[package]]
 name = "certval_stores_mozilla"
-version = "1.0.0-rc.4"
+version = "1.0.0-rc.5"
 dependencies = [
  "certval",
  "certval_stores_core",
@@ -92,9 +91,9 @@ dependencies = [
 
 [[package]]
 name = "certval_stores_provider_core"
-version = "1.0.0-rc.1"
+version = "1.0.0-rc.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "46fa7b54ececc332fd705fb5f5f9e4424ab140c8fe6970f979ca03be677f5b28"
+checksum = "9e2215bf0c0f2c8052082b000ceb121b2624d1a8c635431836088ea80534633a"
 
 [[package]]
 name = "cfg-if"
@@ -605,17 +604,6 @@ checksum = "66cf8fedced2fcf12406bcb34223dffb92eaf34908ede12fed414c82b7f00b3e"
 dependencies = [
  "base16ct",
  "serde",
-]
-
-[[package]]
-name = "sha1"
-version = "0.11.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aacc4cc499359472b4abe1bf11d0b12e688af9a805fa5e3016f9a386dc2d0214"
-dependencies = [
- "cfg-if",
- "cpufeatures",
- "digest",
 ]
 
 [[package]]

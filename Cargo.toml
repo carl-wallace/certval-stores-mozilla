@@ -1,6 +1,6 @@
 [package]
 name = "certval_stores_mozilla"
-version = "1.0.0-rc.4"
+version = "1.0.0-rc.5"
 edition = "2021"
 rust-version = "1.89"
 description = "Mozilla root program trust store for certval, generated from the CCADB report Mozilla publishes"
@@ -15,18 +15,18 @@ include = ["src/**", "README.md", "CHANGELOG.md", "roots/**/*.der", "cas/**/*.cb
 
 [dependencies]
 # The StoreEntry type and TrustStoreProvider trait, shared with the certval_stores_* family.
-certval_stores_provider_core = "1.0.0-rc.1"
+certval_stores_provider_core = "1.0.0-rc.2"
 
 [dev-dependencies]
 # default-features = false for the same reason as the core crate: certval's
 # defaults pull reqwest, and a dev-dependency taking them puts the HTTP stack
 # back into the test graph however core's client features are configured, so a
 # --no-default-features test run would not build the shape it claims to.
-certval_stores_core = { version = "0.1.0-rc.1", default-features = false, features = ["test-util"] }
+certval_stores_core = { version = "0.1.0-rc.2", default-features = false, features = ["test-util"] }
 # `rsa` because most of the roots are RSA-signed: without it certval's
 # signature verification returns Unrecognized rather than failing loudly, and
 # the conformance suite would pass while checking nothing.
-certval = { version = "0.2.0-rc.3", default-features = false, features = ["rsa"] }
+certval = { version = "0.2.0-rc.5", default-features = false, features = ["rsa"] }
 # Versions tracked to certval's, so the OIDs and digests the tests use are the
 # same types certval works with rather than a second copy of them.
 const-oid = { version = "0.10.2", features = ["db"] }
