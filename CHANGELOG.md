@@ -3,6 +3,27 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 an increase to the minimum supported Rust version is not treated as a breaking change.
 See the README's "Versioning" section for what each level means for the trust material.
 
+## [1.0.0-rc.6] - 2027-01-02
+
+### Changed
+- The trust material is CCADB's as of 2026-12-29, from 2026-12-01. The roots and their trust bits
+  are unchanged.
+- The intermediate-CA store (`mozilla_cas`) carries 2513 certificates, from 2472: 61 added and 20
+  dropped.
+  - Added: 17 Sectigo CAs (Public Server Authentication DV, OV and EV E29, E30, R29 and R30, CN
+    Server Authentication DV, OV and EV E30, and Public Email Protection E31 and R31), ten Google
+    Trust Services CAs (WE6 to WE10, WR6 to WR9 and MR2), Cloudflare TLS Issuing ECC CA 5 to 8,
+    four BJCA CA2 G4 TLS CAs, four D-TRUST DV and OV CAs 2026, three each from e-Szigno (ECC TLS
+    2026), vTrus (ECC CA-384), WISeKey CertifyID and ZeroSSL (ECC CA 3), Apple Public Server ECC
+    CA 3 and EV Server ECC CA 5, Trust Provider TLS ECC P384 and RSA 4096 G5, Banco Votorantim AR3
+    EV TLS CA 2026, Deutsche Telekom AG SMIME RSA CA 26, TuringSign ECC Secure CA 4, ZONER CA, and
+    two issued earlier, Cybertrust Japan Extended Validation Server CA and GeoTrust ECC CA 2018.
+  - Dropped as expired: four cPanel High Assurance and Extended Validation CAs (2026-12-13) and
+    three Corporation Service Company Trusted Secure CAs (2026-12-20).
+  - Dropped while still within their validity period: four BJCA CA2 G3 SSL CAs, five Certigna CAs
+    (Entity Code Signing, Services, Wild, and Server Authentication OVCP and OVCP EU G1), Telia CA
+    EC QWAC R1, and vTrus ECC DV, OV and EV SSL CAs.
+
 ## [1.0.0-rc.5] - 2026-12-07
 
 ### Changed
